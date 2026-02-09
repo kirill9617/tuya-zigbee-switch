@@ -1,9 +1,9 @@
 {
-  "cxw02yp3": [
+  "mrduubod": [
     {
       "description": "Custom switch (https://github.com/romasku/tuya-zigbee-switch)",
       "modelNames": [
-        "TS0014-custom"
+        "MS4"
       ],
       "options": {
         "endpointName": {
@@ -20,7 +20,7 @@
     },
     {
       "modelNames": [
-        "TS0014-custom"
+        "MS4"
       ],
       "exposes": [
         "networkIndicator"
@@ -43,7 +43,7 @@
     },
     {
       "modelNames": [
-        "TS0014-custom"
+        "MS4"
       ],
       "properties": [
         "status",
@@ -82,7 +82,7 @@
     },
     {
       "modelNames": [
-        "TS0014-custom"
+        "MS4"
       ],
       "exposes": [
         "pressAction",

@@ -231,7 +231,7 @@ const romasku = {
 const definitions = [
     {
         zigbeeModel: [
-            "TS0014-custom",
+            "MS4",
         ],
         model: "TS0014",
         vendor: "Tuya-custom",
