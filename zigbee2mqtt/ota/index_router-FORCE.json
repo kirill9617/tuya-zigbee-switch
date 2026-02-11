@@ -1,16 +1,16 @@
 [
   {
-    "fileName": "tlc_switch-1.1.2-5dbb855b-forced.zigbee",
+    "fileName": "tlc_switch-1.1.2-1454bc09-forced.zigbee",
     "fileVersion": 4294967295,
-    "fileSize": 186722,
-    "url": "https://github.com/kirill9617/tuya-zigbee-switch/raw/ee518c1281db9971bd32aff6413c3959fa5d38cb/bin/router/SWITCH_MOES_ALL_TS0014/tlc_switch-1.1.2-5dbb855b-forced.zigbee",
+    "fileSize": 186730,
+    "url": "https://github.com/kirill9617/tuya-zigbee-switch/raw/refs/heads/ts0014_cxw02yp_nomcu/bin/router/SWITCH_MOES_ALL_TS0014/tlc_switch-1.1.2-1454bc09-forced.zigbee",
     "imageType": 43566,
     "manufacturerCode": 4169,
-    "sha512": "73f3039f917eed763d836ee224d9eb9f37e1e48ad12e0985247d966373ef43055cf31c39b357be221aa98e594a6a1c843c4716bc16d398981492caf840367e36",
+    "sha512": "1f3e7e32562a9dd0d51eacbb872fe195c916f90512e2ac11fd9c0c3aa4750ff8aae6c458175e7de782b4e649d618fef53ee9c8965ed8f31670d2eef108bd97f0",
     "otaHeaderString": "Custom zigbee firmware\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
     "manufacturerName": [
       "_TZ3000_mrduubod",
-      "mrduubod"
+      "cxw02yp3"
     ]
   }
 ]
